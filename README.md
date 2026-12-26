@@ -1,59 +1,81 @@
-# Legal Operations & Business Performance Analytics
+# Legal Operations & Business Performance
 
 ## Project Overview
 
-This project focuses on analyzing customer subscription and platform usage data to understand product adoption, account engagement, revenue performance, churn and customer retention.
+This project is based on my professional experience in data analytics, business intelligence, and operational reporting.
 
-The project uses SQL, Python and Power BI to transform multi-source data into meaningful business insights.
+The objective was to analyze large-scale operational data, monitor key performance indicators (KPIs), improve reporting processes, and develop interactive Power BI dashboards to support business decision-making.
+
+The project involved working with large datasets, performing data analysis, developing analytical reports, and creating business performance dashboards using SQL, Python, and Power BI.
 
 ## Business Objectives
 
-- Analyze customer subscription and platform usage.
-- Monitor Monthly Recurring Revenue (MRR).
-- Track customer churn and retention.
-- Evaluate account health and engagement.
-- Identify customer segmentation and business trends.
-- Automate recurring MIS reporting.
+- Analyze operational and business performance.
+- Monitor key performance indicators (KPIs).
+- Identify trends, patterns, and performance gaps.
+- Improve reporting accuracy and efficiency.
+- Develop interactive dashboards for business stakeholders.
+- Support management decision-making through data-driven insights.
 
-## Technologies Used
+## Tools & Technologies
 
-- SQL
-- MySQL
+- SQL / MySQL
 - Python
 - Pandas
-- Power BI
+- NumPy
+- Microsoft Power BI
 - DAX
-- Power Query (M)
-- Excel
+- Power Query
+- Microsoft Excel
 
-## Key Analysis Areas
+## Key Responsibilities & Contributions
 
-1. Monthly Recurring Revenue (MRR)
-2. Customer Churn Analysis
-3. Customer Retention Analysis
-4. Account Health Monitoring
-5. Customer Segmentation
-6. Period-over-Period Growth
-7. Executive MIS Reporting
+- Performed data extraction, transformation, and analysis.
+- Worked with large datasets to identify meaningful business insights.
+- Developed analytical reports and interactive dashboards.
+- Created DAX measures for KPI calculations.
+- Performed data validation and quality checks.
+- Automated repetitive reporting activities.
+- Analyzed operational performance and reporting metrics.
+- Supported stakeholders with business reporting and analytical requirements.
 
-## Project Workflow
+## Key Analytical Areas
 
-1. Data extraction using SQL.
-2. Data cleaning and transformation using Python and Power Query.
-3. Data validation and quality checks.
-4. Data modeling using relational tables.
-5. KPI development using DAX.
-6. Interactive dashboard development in Power BI.
-7. Business insights and reporting automation.
+- Legal Operations Performance Analysis
+- Operational KPI Monitoring
+- Business Performance Reporting
+- Trend and Variance Analysis
+- Data Quality and Validation
+- Dashboard Development
+- Management Reporting
+- Process and Reporting Efficiency
 
-## Dashboard Preview
+## Project Scale & Impact
 
-Power BI dashboard screenshots will be added here.
+- Worked with approximately 1.2M+ records.
+- Contributed to 5+ analytical dashboards.
+- Worked with 35+ DAX measures.
+- Supported reporting automation and operational performance monitoring.
+
+*Project metrics are included subject to disclosure authorization and accurate attribution.*
 
 ## Skills Demonstrated
 
-SQL | Python | Pandas | Power BI | DAX | Power Query | Data Modeling | KPI Development | MIS Reporting | Data Visualization
+SQL | MySQL | Python | Pandas | NumPy | Power BI | DAX | Power Query | Excel | Data Analytics | Data Visualization | Business Intelligence | MIS Reporting
 
-## Conclusion
+## Key Learning Outcomes
 
-This project demonstrates how data analytics and business intelligence tools can support customer engagement monitoring, revenue analysis, retention strategies and business decision-making.
+- Gained practical experience in analyzing large-scale operational datasets.
+- Improved understanding of business KPI development and monitoring.
+- Developed experience in Power BI dashboard development.
+- Strengthened SQL-based data analysis and reporting skills.
+- Improved data validation and reporting automation capabilities.
+- Learned to translate business requirements into analytical solutions.
+
+## Professional Experience Disclaimer
+
+This project description represents work undertaken as part of my professional experience.
+
+Due to company confidentiality and data protection requirements, original datasets, source code, internal dashboards, screenshots, and proprietary business information are not publicly shared.
+
+This repository is intended to document professional project experience, analytical responsibilities, tools, and technical skills applied during the project.
