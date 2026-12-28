@@ -6,7 +6,7 @@ This project is based on my professional experience in data analytics, business 
 
 The objective was to analyze large-scale operational data, monitor key performance indicators (KPIs), improve reporting processes, and develop interactive Power BI dashboards to support business decision-making.
 
-The project involved working with large datasets, performing data analysis, developing analytical reports, and creating business performance dashboards using SQL, Python, and Power BI.
+The project involved working with large datasets, performing data analysis, developing analytical reports, and creating business performance dashboards using SQL, Python, and Power BI. 
 
 ## Business Objectives
 
